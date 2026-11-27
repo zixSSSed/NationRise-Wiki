@@ -1,6 +1,6 @@
 name: Deploy wiki
 
-# Сборка и публикация вики на GitHub Pages при каждом пуше в master.
+# Публикация вики на GitHub Pages при каждом пуше в master (переадресации на сайт + markdown для него).
 on:
   push:
     branches: [master, main]
@@ -23,8 +23,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install mkdocs-material
-      - run: mkdocs build --strict
+      # 28.11.2026: вики переехала на nationrise.space/wiki. Здесь правят текст, а Pages отдаёт переадресации
+      # и сам markdown (/md/<страница>.md) — сайт берёт его при открытии страницы. Старая сборка: mkdocs build.
+      - run: python tools/pages.py https://nationrise.space
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
