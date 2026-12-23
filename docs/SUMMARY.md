@@ -26,11 +26,18 @@
 * [🐴 Обозы](caravans.md)
 * [🏛 Чудеса света](wonders.md)
 
+## Автоматизация
+
+* [🤖 Миньоны](minions.md)
+* [⚒ Кастомные крафты](crafts.md)
+
 ## Занятия
 
 * [🎣 Рыбалка](fishing.md)
+* [⛏ Шахта на спавне](mine.md)
 * [🍯 Пасеки и мёд](apiary.md)
 * [🍺 Алковарка](brewing.md)
+* [🧞 Шайтан](shaitan.md)
 * [🎪 Ивенты](events.md)
 * [🗡 PvP](pvp.md)
 * [🧩 Прочие механики](extras.md)
